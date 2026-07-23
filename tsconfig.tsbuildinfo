@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/contexts/cartcontext.tsx","./src/lib/supabase.ts","./src/pages/adminpage.tsx","./src/pages/cartpage.tsx","./src/pages/storepage.tsx"],"version":"6.0.3"}
